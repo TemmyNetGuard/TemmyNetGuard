@@ -13,7 +13,7 @@ I'm a passionate cybersecurity learner currently training at **Altschool Africa*
 - 🎓 Currently studying at **Altschool Africa** — Cybersecurity Track
 - 🏅 Certified: **ISC2 Certified in Cybersecurity (CC)**
 - 🌱 Currently deepening my knowledge in **Network Security & SOC Operations**
-- 🎯 Goal: Become a proficient **SOC Analyst**
+- 🎯 Goal: Become a proficient **Cybersecurity Analyst**
 - 📍 Based in **Nigeria**
 
 ---
